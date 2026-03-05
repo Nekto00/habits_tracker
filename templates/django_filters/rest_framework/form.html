@@ -1,0 +1,10 @@
+{% load rest_framework %}
+<div class="form-inline">
+    {% for field in filter.form %}
+        <div class="form-group">
+            <label>{{ field.label }}: </label>
+            {{ field }}
+        </div>
+    {% endfor %}
+    <button type="submit" class="btn btn-default">Применить фильтр</button>
+</div>
